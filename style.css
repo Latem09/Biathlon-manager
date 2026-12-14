@@ -3,3 +3,5 @@ section{overflow:visible}table{white-space:normal;table-layout:fixed}td,th{overf
 @media(max-width:600px){body{overflow-x:hidden}nav{position:sticky;top:0;z-index:4} .raceControls{position:sticky;top:100px} .targets{font-size:20px;letter-spacing:2px} td button{max-width:100%;overflow-wrap:anywhere} .pod{min-width:0} header{background:#12365c;color:white}}
 
 .raceProgression{display:grid;gap:12px;margin:12px 0}.progressCard{border:1px solid #c6d9e8;border-radius:10px;padding:10px;background:#f2f7fb}.progressHeading{display:flex;justify-content:space-between;gap:8px;font-weight:bold}.progressCard p{margin:8px 0}.progressCard table{margin:0}.progressCard th:first-child{width:72%}
+
+.currentRelayAthlete{display:block;margin-top:3px;font-size:.85em;line-height:1.25;color:#526b80;font-weight:400;overflow-wrap:normal;word-break:normal}
