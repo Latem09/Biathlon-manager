@@ -1,3 +1,3 @@
-# Biathlon Manager V2 — révision intermédiaire
-Remplacer les sept fichiers à la racine du dépôt GitHub Pages. Exporter la sauvegarde V1 avant remplacement. Les sauvegardes V1 sont acceptées mais les historiques absents ne peuvent pas être reconstruits intégralement. Nouvelle carrière conseillée.
-Tests : node test.cjs (simulation de trois saisons). Pas de validation navigateur mobile réelle. Les notes et le calendrier restent approximatifs ; des athlètes fictifs complètent les effectifs. Les animations, qualifications et statistiques nécessitent encore des tests et compléments. Cette version ne constitue pas une validation exhaustive des 33 demandes.
+# Biathlon Manager V3
+Remplacer les sept fichiers à la racine du dépôt GitHub Pages. Nouvelle carrière obligatoire : les sauvegardes V3 utilisent des emplacements distincts, les anciennes restent dans le stockage local. Exporter les anciennes avant remplacement si nécessaire.
+Tests : node test.cjs. Effectif 6 par sexe, Coupe du monde et Mondiaux uniquement, historique des classements et des notes. Les données sportives et le calendrier restent approximatifs, pas une base officielle actualisée. Les animations, qualifications, progression et interface mobile nécessitent encore une validation approfondie. Les JO ne sont pas implémentés.
