@@ -1,0 +1,4 @@
+# Biathlon Manager — prototype jouable
+Décompresser le ZIP, ouvrir index.html ou déposer les quatre fichiers web à la racine d'un dépôt GitHub public. Settings > Pages > Deploy from a branch > main > / (root) > Save.
+
+Données : calendrier des étapes et programme des Mondiaux d'après https://www.biathlonworld.com/calendar?CupLevel=1&EventId=BT2627SWRLCH__&SeasonId=2627 et https://biathlonresults.com/?view=schedule_event ; certaines journées et disciplines sont approximatives. Liste partielle de noms réels, âges et notes estimés, non vérifiés individuellement. Les quotas IA et certains barèmes sont simplifiés. Les JO ne sont pas inclus. Duels affichés en résumé, pas d'animation balle par balle. Les archives et statistiques sont partielles. Les sauvegardes sont locales (localStorage), exporter régulièrement. Pas de garantie de capacité sur 50 saisons. Le fichier test.cjs permet un test moteur via Node.js.
