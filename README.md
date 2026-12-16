@@ -1,9 +1,9 @@
-# Biathlon Manager V5.3 — Mise à jour sonore
+# Biathlon Manager V5.4 — Duels et simulation de saison
 
 ## Installation GitHub Pages
 Décompresser l'archive et téléverser **tous les fichiers** à la racine du dépôt existant, en remplaçant les fichiers portant le même nom. Aucun dossier à créer. Committer les changements puis attendre le redéploiement GitHub Pages. Rafraîchir la page si elle affiche encore l'ancienne version.
 
-La V5.3 utilise les mêmes données, moteur et clés IndexedDB que la V5.2.1 ; aucune nouvelle carrière n'est nécessaire. Exporter sa sauvegarde avant une mise à jour est recommandé. Ne pas effacer les données du navigateur.
+La V5.4 conserve la base de données, les fichiers audio et les clés IndexedDB de la V5.3 ; les modifications du moteur sont limitées à la simulation rapide et au renouvellement des effectifs. Aucune nouvelle carrière n'est nécessaire. Exporter sa sauvegarde avant une mise à jour est recommandé. Ne pas effacer les données du navigateur.
 
 ## Audio
 - Menu : musique originale en boucle. Course : musique originale en boucle. Le son démarre après un premier geste de l'utilisateur.
@@ -23,3 +23,9 @@ Les fonctionnalités, données de 157 athlètes, profils, variation intersaison 
 ## Contrôles
 `node test.cjs` : simulation sur trois saisons, âges et variations intersaison.
 `node test_audio.cjs` : module Web Audio avec API simulée, transitions réelles des états de course et de test, simultanéité des tirs, réglages et suspension. La lecture réellement audible sur téléphone reste à valider après installation.
+
+## Nouveautés V5.4
+- Duel de tir : toujours cinq cibles. Les trois cartouches de pioche des relais sont vertes au départ et passent au noir à chaque utilisation ; après les cinq tirs initiaux, les pioches visent les cibles ratées. Une pioche réussie blanchit la cible, une pioche ratée la laisse rouge. Pénalités indiquées à la fin, sons synchronisés. Cadence de l'animation multipliée par 1,25 (temps d'animation divisés par 1,25), sans modifier les temps de course. Un test relais dédié est disponible.
+- Paramètres > Codes de triche et tests > Simuler jusqu'au bilan annuel : confirme puis simule le reste de la saison via les routines normales, incluant la préparation, les courses et historiques, l'IA et les finances. Les postes libres de notre équipe sont recrutés automatiquement si le budget le permet. Arrêt au bilan annuel avant les dépenses/attributions et le renouvellement de l'intersaison, lesquels restent effectués par le bouton Intersaison. La simulation modifie et sauvegarde la carrière.
+- Le bilan annuel affiche séparément les retraités et les arrivants, hommes/femmes. Le plan est sauvegardé avant application et appliqué une seule fois à l'intersaison. Les recrutements IA comblent le minimum de quatre hommes et quatre femmes par nation représentée dans le circuit, puis ajoutent 3 à 6 jeunes indépendamment des départs, en favorisant les petits effectifs et les équipes vieillissantes. Plafond préférentiel de sept par sexe. Les nations initialement absentes ne sont pas ajoutées ; les nouvelles carrières complètent les nations représentées dès le départ. Les anciennes carrières bénéficient du minimum à la prochaine intersaison. Les jeunes IA ont 19–22 ans, des notes variées de niveau circuit et un potentiel caché. Nos recrues restent gérées par le joueur hors simulation rapide.
+- `node test_v54.cjs` : six saisons complètes en accéléré (420 courses), progression des rookies, plan de renouvellement stable y compris après sérialisation, retraites, globes, finances et effectifs minimum. `node test_audio.cjs` vérifie également cinq cibles/cartouches et bruitages dans un DOM simulé. Le rendu et le son sur un téléphone réel restent à valider.
