@@ -1,12 +1,25 @@
-# Biathlon Manager V3
-Remplacer les sept fichiers à la racine du dépôt GitHub Pages. Nouvelle carrière obligatoire : les sauvegardes V3 utilisent des emplacements distincts, les anciennes restent dans le stockage local. Exporter les anciennes avant remplacement si nécessaire.
-Tests : node test.cjs. Effectif 6 par sexe, Coupe du monde et Mondiaux uniquement, historique des classements et des notes. Les données sportives et le calendrier restent approximatifs, pas une base officielle actualisée. Les animations, qualifications, progression et interface mobile nécessitent encore une validation approfondie. Les JO ne sont pas implémentés.
+# Biathlon Manager V5.3 — Mise à jour sonore
 
-## V5.1 — Profils diversifiés
-30 profils personnalisés (210 évaluations), plages adaptées au ski et à la précision, dispersion triangulaire des autres caractéristiques, profils diversifiés pour les recrues et les athlètes expérimentés. Les 30 profils sont prioritaires dans les quotas initiaux. Les sauvegardes existantes conservent leurs caractéristiques et leur historique; les nouvelles recrues utilisent le nouveau générateur. Pour bénéficier de tous les profils initiaux, créer une nouvelle carrière. Les évaluations sont des choix de conception, pas un classement officiel vérifié.
+## Installation GitHub Pages
+Décompresser l'archive et téléverser **tous les fichiers** à la racine du dépôt existant, en remplaçant les fichiers portant le même nom. Aucun dossier à créer. Committer les changements puis attendre le redéploiement GitHub Pages. Rafraîchir la page si elle affiche encore l'ancienne version.
 
-V5.2 — bilan hebdomadaire, statistiques, U23, quatre profils et événements.
-Âges : 42 sur 157 renseignés d'après les sources accessibles (World Tips / Wikidata, guide IBU 2025-26, biographies). Les 115 autres gardent l'initialisation approximative antérieure : correction exhaustive non terminée. Les âges et profils initiaux ne changent pas les sauvegardes existantes. Les anciennes séances d'entraînement sans historique ne peuvent pas être reconstituées.
+La V5.3 utilise les mêmes données, moteur et clés IndexedDB que la V5.2.1 ; aucune nouvelle carrière n'est nécessaire. Exporter sa sauvegarde avant une mise à jour est recommandé. Ne pas effacer les données du navigateur.
 
-## V5.2.1
-157 âges initiaux issus de la collecte précédente, sans tirage aléatoire. Variation intersaison indépendante par caractéristique, potentiel inchangé, probabilités de perte croissantes dès 30 ans (âge de la nouvelle saison). Les sauvegardes existantes gardent leurs âges; la variation s’applique aux intersaisons suivantes. Les dates sources n’ont pas été revérifiées individuellement lors de cette livraison.
+## Audio
+- Menu : musique originale en boucle. Course : musique originale en boucle. Le son démarre après un premier geste de l'utilisateur.
+- Dernier tir : la musique de course continue sans redémarrage, à 20 % du volume choisi. Les bruitages de tir commencent au même événement d'animation que la révélation de la cible. Chaque tir utilise l'un des quatre échantillons, avec une légère variation de hauteur/volume ; les tirs simultanés peuvent se chevaucher.
+- Sprint final : musique et ambiance de supporters mixées, puis retour au menu.
+- Les tests duels/sprint dans Paramètres > Codes de triche et tests utilisent les mêmes événements audio que les courses, sans enregistrer une course ni modifier la carrière.
+- Paramètres > Son : musique et effets activables indépendamment, volumes 0–100 %, réglages enregistrés localement. Le son se met en pause lorsque la page est masquée.
+- Simulation instantanée : pas d'animation ni de son de duel, comme auparavant.
+
+## Sources audio
+Musiques originales générées pour le projet. Quatre extraits de tirs : « 22 multiple shots » — Tito Lahaye, Freesound (CC0), https://freesound.org/people/Tito%20Lahaye/sounds/200460/ .
+Ambiance de sprint : vidéo 32743.mp4 fournie par le joueur (droits de diffusion à vérifier avant publication publique), premières deux secondes retirées ; cloches de vache Sadiquecat (851621, 801793), vuvuzelas Audioflow (157745) et nomerodin1 (557277), trompette moxobna (36163), tous sur Freesound sous CC0. Les sons ont été édités et mixés.
+
+## Héritage V5.2.1
+Les fonctionnalités, données de 157 athlètes, profils, variation intersaison et sauvegardes de la V5.2.1 sont conservées. Les dates sources des âges n'ont pas été revérifiées dans cette version. Les JO ne sont pas implémentés. Les anciens historiques incomplets ne peuvent être reconstitués.
+
+## Contrôles
+`node test.cjs` : simulation sur trois saisons, âges et variations intersaison.
+`node test_audio.cjs` : module Web Audio avec API simulée, transitions réelles des états de course et de test, simultanéité des tirs, réglages et suspension. La lecture réellement audible sur téléphone reste à valider après installation.
