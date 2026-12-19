@@ -27,3 +27,16 @@ nav{display:flex;align-items:flex-start;gap:8px;position:static;padding:8px;flex
 .budget56{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#d9ecf8;border:1px solid #b2d1e5;color:#12365c;border-radius:9px;padding:12px;margin-bottom:12px}.budget56 strong{font-size:19px}
 .adminForm56{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.adminForm56 input{width:120px}.adminForm56 button{flex:0 1 auto}button:disabled{opacity:.5;cursor:not-allowed}
 @media(max-width:600px){nav{position:static;display:grid;grid-template-columns:1fr;gap:4px;padding:5px}.navGroup56{padding:4px 6px}.navButtons56{gap:4px}.navButtons56 button{font-size:12px;padding:5px 7px}.navLabel56{margin-bottom:3px}.raceControls{top:0}}
+
+/* V5.8: navigation de course compacte et actions du bilan */
+.raceNav58{display:block;border-radius:8px;padding:8px 10px}
+.raceStep58{display:grid;grid-template-columns:minmax(65px,1fr) minmax(0,2fr) minmax(75px,1fr);align-items:start;gap:6px;min-height:72px}
+.stepSide58{display:flex;flex-direction:column;align-items:center;text-align:center;gap:3px}
+.stepSide58 small{font-size:11px;line-height:1.15;overflow-wrap:anywhere;max-width:100%}
+.stepArrow58{font-size:34px!important;line-height:1;padding:0!important;width:48px;height:44px;background:#176ba4;color:white;border:0;border-radius:8px}
+.stepCurrent58{align-self:start;text-align:center;color:#12365c;font-size:19px;line-height:1.15;padding:12px 0 0;overflow-wrap:anywhere}
+.stepInstant58{display:flex;justify-content:center;clear:both}
+.resultActions58{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:6px;margin-bottom:8px}
+.resultTabs58{display:flex;flex-wrap:wrap;gap:4px;flex:1;min-width:0}
+.resultActions58>button{margin-left:auto;white-space:normal}
+@media(max-width:600px){.resultActions58 button{font-size:12px;padding:6px 7px}.stepCurrent58{font-size:17px}}
