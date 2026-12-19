@@ -40,3 +40,5 @@ nav{display:flex;align-items:flex-start;gap:8px;position:static;padding:8px;flex
 .resultTabs58{display:flex;flex-wrap:wrap;gap:4px;flex:1;min-width:0}
 .resultActions58>button{margin-left:auto;white-space:normal}
 @media(max-width:600px){.resultActions58 button{font-size:12px;padding:6px 7px}.stepCurrent58{font-size:17px}}
+
+.medalParts59{display:block;color:#526b80;font-size:10px;line-height:1.15;}
